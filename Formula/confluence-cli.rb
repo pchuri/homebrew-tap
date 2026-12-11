@@ -1,8 +1,8 @@
 class ConfluenceCli < Formula
   desc "Command-line interface for Atlassian Confluence"
   homepage "https://github.com/pchuri/confluence-cli"
-  url "https://registry.npmjs.org/confluence-cli/-/confluence-cli-2.31.4.tgz"
-  sha256 "870bbff4730efad357517e00d16b54a0c9b45293007f6b58e8bbcd936b7a1061"
+  url "https://registry.npmjs.org/confluence-cli/-/confluence-cli-2.31.5.tgz"
+  sha256 "f1761146532b35e704cf03294398b1a31c3b7dbebd2c18320f2a132932c6cdb1"
   license "MIT"
 
   depends_on "node"
